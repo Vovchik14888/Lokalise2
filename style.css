@@ -1,0 +1,772 @@
+@import url("https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&display=swap");
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+header {
+  width: 100%;
+  max-width: 1338px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.header_container {
+  width: 100%;
+  max-width: 731px;
+  margin-top: 34px;
+  margin-bottom: 33px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.header_container--nav {
+  width: 100%;
+  max-width: 550px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.header_container--nav--link {
+  font-family: Rubik;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 15px;
+  line-height: 20px;
+  letter-spacing: 0%;
+  color: #000000;
+  text-decoration: none;
+}
+
+.header_btns {
+  width: 100%;
+  max-width: 250px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.header_btns--login {
+  font-family: Rubik;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 16px;
+  letter-spacing: 0%;
+  text-align: center;
+  color: #000000;
+  width: 120px;
+  height: 45px;
+  background-color: white;
+  border: 1px solid #00000080;
+}
+
+.header_btns--try {
+  font-family: Rubik;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 16px;
+  letter-spacing: 0%;
+  text-align: center;
+  color: white;
+  width: 120px;
+  height: 45px;
+  background-color: #ff6336;
+  border: 1px solid #ff6336;
+}
+
+main {
+  border-top: 1px solid #cccccc;
+}
+
+.accelerate {
+  width: 100%;
+  max-width: 1290px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 129px;
+  margin-bottom: 182px;
+}
+
+.accelerate_container {
+  width: 100%;
+  max-width: 538px;
+}
+
+.accelerate_container--title {
+  font-family: Rubik;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 65px;
+  line-height: 70px;
+  letter-spacing: 0%;
+  color: #000000;
+  margin-bottom: 51px;
+}
+
+.accelerate_container--text {
+  font-family: Rubik;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 25px;
+  line-height: 35px;
+  letter-spacing: 0%;
+  color: black;
+  margin-bottom: 50px;
+}
+
+.accelerate_container--btns {
+  width: 100%;
+  max-width: 330px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.accelerate_container--btns--try {
+  font-family: Rubik;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 16px;
+  line-height: 60px;
+  letter-spacing: 0%;
+  text-align: center;
+  color: white;
+  background-color: #ff6336;
+  width: 160px;
+  height: 60px;
+  border: 1px solid #ff6336;
+}
+
+.accelerate_container--btns--book {
+  font-family: Rubik;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 16px;
+  line-height: 60px;
+  letter-spacing: 0%;
+  text-align: center;
+  color: black;
+  background-color: white;
+  width: 160px;
+  height: 60px;
+  border: 1px solid black;
+}
+
+.accelerate_container--info {
+  font-family: Rubik;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 15px;
+  line-height: 25px;
+  letter-spacing: 0%;
+  color: black;
+  margin-top: 25px;
+  margin-bottom: 182px;
+}
+
+.sponzer {
+  width: 100%;
+  margin: 0 auto;
+  background-color: #ff9c7d;
+}
+
+.sponzer_container {
+  width: 100%;
+  max-width: 1440px;
+  margin: 0 auto;
+}
+
+.sponzer_title {
+  font-family: Rubik;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 50px;
+  line-height: 60px;
+  letter-spacing: 0%;
+  text-align: center;
+  color: black;
+  padding-top: 100px;
+  padding-bottom: 60px;
+  width: 100%;
+  max-width: 720px;
+  margin: 0 auto;
+}
+
+.sponzer_logo {
+  width: 100%;
+  max-width: 1290px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 60px;
+  margin: 0 auto;
+  padding-bottom: 96px;
+}
+
+.localization {
+  padding-top: 90px;
+  padding-bottom: 150px;
+    width: 100%;
+  max-width: 1290px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  row-gap: 250px;
+}
+
+.localization_container {
+    display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 80px;
+  max-width: 1290px;
+  margin: 0 auto 120px auto;
+}
+
+
+.localization_container-text {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  justify-content: center;
+  width: 520px;
+}
+
+.localization_container-text-title {
+  font-family: Rubik;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 50px;
+  line-height: 60px;
+  letter-spacing: 0%;
+  color: black;
+}
+
+.localization_container-text-subtitle {
+  font-family: Rubik;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 20px;
+  line-height: 30px;
+  letter-spacing: 0%;
+  color: black;
+}
+
+.localization_container-text-subtitle span {
+  text-decoration: underline;
+  text-decoration-style: solid;
+  text-decoration-thickness: 0%;
+}
+
+.localization_container-text-text {
+  font-family: Rubik;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 20px;
+  line-height: 30px;
+  letter-spacing: 0%;
+}
+
+.localization_container-img {
+  height: 632px;
+  
+}
+
+
+.localization_container-text1 {
+  width: 491px;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  justify-content: center;
+}
+
+.localization_container-text2 {
+  width: 450px;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  justify-content: center;
+}
+
+.localize {
+  background-color: #FFF8E4;
+}
+
+.localize_container {
+  width: 100%;
+  max-width: 1290px;
+  margin: 0 auto;
+}
+
+.localize_container_title {
+  font-family: Rubik;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 25px;
+  line-height: 35px;
+  letter-spacing: 0%;
+  text-align: center;
+  padding-top: 120px;
+  margin-bottom: 58px;
+}
+
+.localize_container_box {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  row-gap: 57px;
+  padding-bottom: 150px;
+}
+
+.localize_container_box--card {
+  width: 100%;
+  max-width: 330px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.localize_container_box--card--title {
+  font-family: Rubik;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 25px;
+  line-height: 35px;
+  letter-spacing: 0%;
+  text-align: center;
+  margin-top: 26px;
+  margin-bottom: 20px;
+}
+
+.localize_container_box--card--text {
+  font-family: Rubik;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 18px;
+  line-height: 25px;
+  letter-spacing: 0%;
+  text-align: center;
+  max-width: 310px;
+}
+
+.localize_container_box--card--text span {
+  text-decoration: underline;
+  text-decoration-style: solid;
+  text-decoration-thickness: 0%;
+}
+
+.info_container {
+  width: 100%;
+  max-width: 1290px;
+  margin: 0 auto;
+}
+
+.info_container_contaier {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.info_container--title {
+  font-family: Rubik;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 50px;
+  line-height: 60px;
+  letter-spacing: 0%;
+  padding-top: 154px;
+  padding-bottom: 75px;
+}
+
+.info_container_contaier_box {
+  width: 100%;
+  max-width: 409px;
+  margin-bottom: 187px;
+}
+
+.info_container_contaier_box--title {
+  font-family: Rubik;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 30px;
+  line-height: 40px;
+  letter-spacing: 0%;
+  margin-top: 55px;
+  margin-bottom: 34px;
+}
+
+.info_container_contaier_box--text {
+  font-family: Rubik;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 20px;
+  line-height: 30px;
+  letter-spacing: 0%;
+  margin-bottom: 25px;
+}
+
+.info_container_contaier_box--link {
+  font-family: Rubik;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 20px;
+  line-height: 30px;
+  letter-spacing: 0%;
+  text-decoration: underline;
+  text-decoration-style: solid;
+  text-decoration-thickness: 0%;
+  margin-bottom: 187px;
+  color: #000000;
+}
+
+.testimonials {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #C9E8F2;
+}
+
+.testimonials_container {
+  width: 100%;
+  max-width: 1440px;
+}
+
+.testimonials_container_box {
+  width: 100%;
+  max-width: 979px;
+  margin: 0 auto;
+}
+
+.testimonials_container_box--title {
+  font-family: Rubik;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 30px;
+  line-height: 40px;
+  letter-spacing: 0%;
+  padding-top: 63px;
+  padding-bottom: 23px;
+  max-width: 920px;
+}
+
+.testimonials_container_box--text {
+  font-family: Rubik;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 15px;
+  line-height: 25px;
+  letter-spacing: 0%;
+  padding-bottom: 7px;
+}
+
+.testimonials_container_box--img {
+  width: 100%;
+  max-width: 115px;
+  padding-bottom: 165px;
+}
+
+.testimonials--img {
+  width: 100%;
+  max-width: 400px;;
+  padding-right: 75px;
+}
+
+.recognition {
+  background-color: #DABC98;
+  display: flex;
+}
+
+.recognition_container {
+  width: 100%;
+  max-width: 1440px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+
+.recognition_container_box--title {
+  font-family: Rubik;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 35px;
+  line-height: 50px;
+  letter-spacing: 0%;
+  margin-top: 116px;
+  margin-bottom: 111px;
+}
+
+.recognition_container_container {
+  width: 100%;
+  max-width: 481px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.integrate {
+  width: 100%;
+  max-width: 1440px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 0 auto;
+}
+
+.integrate_container {
+  width: 100%;
+  max-width: 1290px;
+  margin: 0 auto;
+}
+
+.integrate_container_box--title {
+  font-family: Rubik;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 65px;
+  line-height: 75px;
+  letter-spacing: 0%;
+  text-align: center;
+  padding-top: 169px;
+  margin: 0 auto;
+  max-width: 791px;
+}
+
+.integrate_container_box--text {
+  font-family: Rubik;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 25px;
+  line-height: 30px;
+  letter-spacing: 0%;
+  text-align: center;
+  max-width: 539px;
+  margin: 0 auto;
+  padding-bottom: 25px;
+}
+
+.integrate_container_box--img {
+  width: 100%;
+  max-width: 1023px;
+  display: flex;
+  margin: 0 auto;
+}
+
+.integrate_container_container_button {
+  width: 100%;
+  max-width: 193px;
+  margin: 0 auto;
+}
+
+.integrate_container_container--button {
+  font-family: Rubik;
+font-weight: 400;
+  font-style: Regular;
+  font-size: 16px;
+  line-height: 60px;
+  letter-spacing: 0%;
+  text-align: center;
+  color: white;
+  background-color: #FF6336;
+  width: 193px;
+  height: 60px;
+  border: 1px solid#FF6336;
+  margin-bottom: 162px;
+}
+
+.localizationeazy {
+  width: 100%;
+  background-color: #FF9C7D;
+  margin: 0 auto;
+}
+
+.localizationeazy_container {
+  width: 100%;
+  max-width: 1440px;
+  display: grid;
+  justify-content: center;
+  justify-items: center;
+  padding-left: 253px;
+}
+
+.localizationeazy_container--title {
+  font-family: Rubik;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 65px;
+  line-height: 75px;
+  letter-spacing: 0%;
+  text-align: center;
+  padding-top: 119px;
+  max-width: 784px;
+  margin: 0 auto;
+}
+
+.localizationeazy_container--text {
+  font-family: Rubik;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 20px;
+  line-height: 30px;
+  letter-spacing: 0%;
+  text-align: center;
+  padding-top: 29px;
+  padding-bottom: 54px;
+}
+
+.localizationeazy_container--button {
+  font-family: Rubik;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 17px;
+  line-height: 60px;
+  letter-spacing: 0%;
+  text-align: center;
+  color: white;
+  background-color: #000000;
+  width: 160px;
+  height: 60px;
+  border: 1px solid black;
+  margin-bottom: 161px;
+}
+
+footer {
+  background-color: #EEEEEE;
+}
+
+.firstfooter {
+  width: 100%;
+  max-width: 1290px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+}
+
+.firstfooter_container {
+  width: 100%;
+  max-width: 370px;
+}
+
+.firstfooter_container--title {
+  font-family: Rubik;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 40px;
+  line-height: 50px;
+  letter-spacing: 0%;
+  margin-top: 92px;
+}
+
+.firstfooter_container--imgfirst {
+  width: 100%;
+  max-width: 300px;
+  padding-top: 28px;
+  padding-bottom: 31px;
+}
+
+.firstfooter_container--imgsecond {
+  width: 100%;
+  max-width: 80px;
+  padding-bottom: 11px;
+}
+
+.firstfooter_container--text1 {
+  font-family: Rubik;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 20px;
+  line-height: 30px;
+  letter-spacing: 0%;
+  max-width: 290px;
+  padding-bottom: 15px;
+}
+
+.firstfooter_container--text2 {
+  font-family: Rubik;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 20px;
+  line-height: 30px;
+  letter-spacing: 0%;
+  padding-bottom: 95px;
+}
+
+.content {
+  width: 100%;
+  max-width: 187px;
+}
+
+.content--title {
+  font-family: Rubik;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 20px;
+  line-height: 25px;
+  letter-spacing: 0%;
+  margin-top: 97px;
+  margin-bottom: 21px;
+}
+
+.content_container--text {
+  font-family: Rubik;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 15px;
+  line-height: 15px;
+  letter-spacing: 0%;
+  padding-bottom: 15px;
+}
+
+.secondfooter {
+  width: 100%;
+  max-width: 1290px;
+  display: flex;
+  justify-content: space-between;
+  margin: 0 auto;
+}
+
+.secondfooter_box--text1 {
+  font-family: Rubik;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 12px;
+  line-height: 15px;
+  letter-spacing: 0%;
+  padding-top: 60px;
+  padding-bottom: 48px;
+  padding-left: 14px;
+  padding-right: 700px;
+}
+
+.secondfooter_box--text2 {
+  font-family: Rubik;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 12px;
+  line-height: 15px;
+  letter-spacing: 0%;
+  padding-top: 48px;
+}
+
+.secondfooter_box--text3 {
+  font-family: Rubik;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 12px;
+  line-height: 15px;
+  letter-spacing: 0%;
+  padding-bottom: 48px;
+}
+
+
+
+
+
+
+
+
